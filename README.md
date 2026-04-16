@@ -45,16 +45,18 @@ A simple and user-friendly **Expense Tracker System** built using Java (Swing) t
 ## 📷 Screenshots
 
 ### 🏠 Main Dashboard
+<img width="502" height="442" alt="java login" src="https://github.com/user-attachments/assets/ef04f26b-7a3f-4655-905e-994fcc38721b" />
 
-![Dashboard]("C:\Users\HP\Desktop\java login.png")
 
 ### ➕ Add Expense
 
-![Add Expense](images/add-expense.png)
+<img width="983" height="647" alt="expense java page" src="https://github.com/user-attachments/assets/b9a396ef-d05d-450b-8c99-ff1e107dd474" />
+
+
 
 ### 📊 Transaction History
 
-![History](images/history.png)
+<img width="932" height="352" alt="image" src="https://github.com/user-attachments/assets/996af15d-3adb-49f4-8dea-9493c7b6ab37" />
 
 ---
 
